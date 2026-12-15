@@ -20,12 +20,6 @@ I built a pipeline that moves HR data from Cloud Storage into BigQuery for analy
 
 [Architecture and screenshots](https://github.com/aymaneEnnaqadi/peopleflow-gcp#architecture) · [Documentation en français](https://github.com/aymaneEnnaqadi/peopleflow-gcp/blob/main/README.fr.md) · [Airflow task log](https://github.com/aymaneEnnaqadi/peopleflow-gcp/blob/main/docs/images/load-log.jpg)
 
-### [Product microservice](https://github.com/aymaneEnnaqadi/microservice-produits) · Java 17 and Spring Boot
-
-I built a REST API with Spring Data JPA and an in-memory H2 database. A separate Spring Cloud Config server reads settings from Git. I can change how many products the API returns and refresh the running service without restarting it.
-
-[API and setup](https://github.com/aymaneEnnaqadi/microservice-produits) · [Configuration server](https://github.com/aymaneEnnaqadi/config-server)
-
 ## Tools I use
 
 | Area | Technologies |

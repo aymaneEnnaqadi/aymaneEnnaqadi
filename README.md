@@ -8,6 +8,10 @@ Based in Morocco 🇲🇦 · **Seeking a final-year internship (PFE)** in **Java
 
 ## Featured projects
 
+### KtabGo · In progress
+
+I’m currently building **KtabGo**, a mobile app that helps readers in Morocco share books and coordinate deliveries. I’m working on the mobile app in **Flutter** and the backend in **Java with Spring Boot**.
+
 ### [PeopleFlow](https://github.com/aymaneEnnaqadi/peopleflow-gcp) · HR data pipeline on Google Cloud
 
 I built a pipeline that moves HR data from Cloud Storage into BigQuery for analysis of payroll, overtime and leave across 12 months. Airflow calls a Python service on Cloud Run, which starts the load and reports how many rows reached BigQuery.
